@@ -1,0 +1,2 @@
+# files to ignore for docker build - think big dependencies and such
+node_modules
